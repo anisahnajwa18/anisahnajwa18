@@ -1,6 +1,6 @@
 # Hi, I'm Anisah 👋
 
-Final-year **Information Security and Assurance** student at Universiti Sains Islam Malaysia (USIM), building toward **SOC and detection engineering**. I like finding the attack in the logs, then writing the rule that catches it next time.
+Final-year **Information Security and Assurance** student at **Universiti Sains Islam Malaysia (USIM)**, interested in **IT audit, GRC and cybersecurity operations**. Exploring security monitoring, access controls and risk assessment through hands-on projects and continuous learning.
 
 📫 anisahnajwa18@gmail.com · Seeking an industrial training placement in cybersecurity
 
